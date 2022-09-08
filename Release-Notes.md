@@ -1,8 +1,10 @@
 # Release Notes
+## 2022/09/08 - 1.1.0
+- 在 GADCustomEvent 中移除了 didUntrackView 的 trek ad destroy 實作
+
 ## 2022/08/26 - 1.0.9
 - 新增了 AotterTrekGADMediaAdapter 作為 admob v9 adapter 的新支援
 - 舊的 CustomEvent 仍然可以使用
-
 
 ## 2022/08/08 - 1.0.8
 - 移除了多餘的 log
@@ -16,6 +18,7 @@
 # Verions 
 | release date | admob mediation version | mediationVersion | mediationVersionCode | 
 | --- | --- | --- | --- |
+| 2022/09/08 | 1.1.0 | AdMob_1.1.0 | 6 |
 | 2022/08/26 | 1.0.9 | AdMob_1.0.9 | 5 |
 | 2022/08/08 | 1.0.8 | AdMob_1.0.8 | 4 |
 | 2022/06/07 | 1.0.8-beta2 | AdMob_1.0.8-beta2 | 3 |
