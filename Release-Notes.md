@@ -1,6 +1,7 @@
 # Release Notes
 ## 2022/09/08 - 1.1.0
 - 在 GADCustomEvent 中移除了 didUntrackView 的 trek ad destroy 實作
+- 在 AotterTrekGADMediatedSuprAd.m 實做了 mediaContentAspectRatio 的回傳
 
 ## 2022/08/26 - 1.0.9
 - 新增了 AotterTrekGADMediaAdapter 作為 admob v9 adapter 的新支援
