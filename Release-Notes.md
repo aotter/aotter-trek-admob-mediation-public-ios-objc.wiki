@@ -1,4 +1,8 @@
 # Release Notes
+
+## 2023/02/07 - 1.1.1
+- 在 podspec 中移除了對於 arm64 架構的排除
+
 ## 2022/09/08 - 1.1.0
 - 在 GADCustomEvent 中移除了 didUntrackView 的 trek ad destroy 實作
 
@@ -18,6 +22,7 @@
 # Verions 
 | release date | admob mediation version | mediationVersion | mediationVersionCode | 
 | --- | --- | --- | --- |
+| 2023/02/07 | 1.1.1 | AdMob_1.1.1 | 7 |
 | 2022/09/08 | 1.1.0 | AdMob_1.1.0 | 6 |
 | 2022/08/26 | 1.0.9 | AdMob_1.0.9 | 5 |
 | 2022/08/08 | 1.0.8 | AdMob_1.0.8 | 4 |
